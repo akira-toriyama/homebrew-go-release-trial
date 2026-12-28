@@ -3,8 +3,8 @@
 class GoReleaseTrial < Formula
   desc "Trial of the formula form of update-tap"
   homepage "https://github.com/akira-toriyama/go-release-trial"
-  url "https://github.com/akira-toriyama/go-release-trial/archive/refs/tags/v0.0.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  url "https://github.com/akira-toriyama/go-release-trial/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "3e48f15056b8f46ddc246002da98dda47d44e4b926afac8b20913198ee8d3e23"
   license "MIT"
 
   depends_on "go" => :build
